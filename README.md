@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=900&color=1F7A8C&center=true&vCenter=true&width=660&lines=Software+Engineer+(AI+%26+Data+Engineering)+%40+Crest+Infosystems;Building+AI+that+knows+when+to+stay+quiet;Explanations+for+mothers%2C+ASHA+workers+and+doctors;AWS+Certified+ML+Engineer+Associate" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=900&color=1F7A8C&center=true&vCenter=true&width=660&lines=Software+Engineer+(AI+%26+Data+Engineering)+%40+Crest+Infosystems;Building+AI+that+knows+when+to+stay+quiet;Explanations+for+mothers%2C+ASHA+workers+and+doctors;AWS+Certified%3A+ML+Engineer%2C+AI+Practitioner%2C+Cloud+Practitioner" alt="Typing intro" />
 </p>
 
 <p align="center">
@@ -49,6 +49,7 @@ Peer reviewer for IJMADA (2026)
 | [**three-voices**](https://github.com/stiFFLer-codes/three-voices) | Research code for uncertainty-gated rendering of a risk alarm across three audiences. | Python |
 | [**champ-pipeline**](https://github.com/stiFFLer-codes/champ-pipeline) | Reconstructs conversations that got split across time and channels (the CARTA framework). | JavaScript |
 | [**DataSaarthi**](https://github.com/stiFFLer-codes/DataSaarthi) | Upload a CSV, get walked through inspection, charts, and AI-written analysis, then save it as a report. | React 19, FastAPI, Supabase |
+| [**Slow & Steady**](https://github.com/stiFFLer-codes/slow-and-steady) · [live site](https://slow-and-steady-ruddy.vercel.app/) | Free, open-source prep for AWS CLF-C02, AIF-C01 and MLA-C02: 300 practice questions per exam, notes by official task statement, timed mocks and spaced review. | HTML, CSS, JavaScript, Vercel |
 
 ## Toolbox
 
@@ -75,8 +76,11 @@ Peer reviewer for IJMADA (2026)
 
 ## Certifications
 
-<img src="https://img.shields.io/badge/AWS%20Certified-Machine%20Learning%20Engineer%20Associate-FF9900?style=for-the-badge&logoColor=white" alt="AWS Certified Machine Learning Engineer Associate" />
-<img src="https://img.shields.io/badge/AWS%20Certified-AI%20Practitioner-FF9900?style=for-the-badge&logoColor=white" alt="AWS Certified AI Practitioner" />
+<a href="https://cp.certmetrics.com/amazon/en/public/verify/credential/bb0b954b110d4edd80bf4c84da1b48c7"><img src="https://img.shields.io/badge/AWS%20Certified-Machine%20Learning%20Engineer%20Associate-FF9900?style=for-the-badge&logoColor=white" alt="AWS Certified Machine Learning Engineer Associate (verify)" /></a>
+<a href="https://cp.certmetrics.com/amazon/en/public/verify/credential/c79285b57b404090a848c4ac93797a36"><img src="https://img.shields.io/badge/AWS%20Certified-AI%20Practitioner-FF9900?style=for-the-badge&logoColor=white" alt="AWS Certified AI Practitioner (verify)" /></a>
+<a href="https://cp.certmetrics.com/amazon/en/public/verify/credential/55a0983bfccb4961b63847bfaa856ae9"><img src="https://img.shields.io/badge/AWS%20Certified-Cloud%20Practitioner-FF9900?style=for-the-badge&logoColor=white" alt="AWS Certified Cloud Practitioner (verify)" /></a>
+
+<sub>Each badge links to AWS's verification page for that certificate.</sub>
 
 ## Off the screen
 
